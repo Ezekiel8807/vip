@@ -1,0 +1,662 @@
+yarn run v1.22.22
+$ C:\Users\DELL\Desktop\webapp-v2\node_modules\.bin\eslint src/app/api/vip/dashboard/route.ts --debug
+2026-03-04T13:30:35.306Z eslint:cli CLI args: [ 'src/app/api/vip/dashboard/route.ts', '--debug' ]
+2026-03-04T13:30:35.307Z eslint:cli Using flat config? true
+2026-03-04T13:30:35.318Z eslint:cli Running on files
+2026-03-04T13:30:35.320Z eslint:eslint Using config loader LegacyConfigLoader
+2026-03-04T13:30:35.320Z eslint:eslint Using file patterns: src/app/api/vip/dashboard/route.ts
+2026-03-04T13:30:35.320Z eslint:eslint Deleting cache file at C:\Users\DELL\Desktop\webapp-v2\.eslintcache
+2026-03-04T13:30:35.336Z eslint:config-loader Calculating config for file C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:35.336Z eslint:config-loader Searching for eslint.config.js
+2026-03-04T13:30:35.339Z eslint:config-loader [Legacy]: Calculating config for C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:35.339Z eslint:config-loader [Legacy]: Using config file C:\Users\DELL\Desktop\webapp-v2\eslint.config.mjs and base path C:\Users\DELL\Desktop\webapp-v2
+2026-03-04T13:30:35.340Z eslint:config-loader Calculating config array from config file C:\Users\DELL\Desktop\webapp-v2\eslint.config.mjs and base path C:\Users\DELL\Desktop\webapp-v2
+2026-03-04T13:30:35.341Z eslint:config-loader Loading config file C:\Users\DELL\Desktop\webapp-v2\eslint.config.mjs
+2026-03-04T13:30:35.341Z eslint:config-loader Loading config from C:\Users\DELL\Desktop\webapp-v2\eslint.config.mjs
+2026-03-04T13:30:35.341Z eslint:config-loader Config file URL is file:///C:/Users/DELL/Desktop/webapp-v2/eslint.config.mjs
+2026-03-04T13:30:36.024Z eslint:rules Loading rule 'block-spacing' (remaining=291)
+2026-03-04T13:30:36.035Z eslint:rules Loading rule 'brace-style' (remaining=290)
+2026-03-04T13:30:36.039Z eslint:rules Loading rule 'comma-dangle' (remaining=289)
+2026-03-04T13:30:36.054Z eslint:rules Loading rule 'dot-notation' (remaining=288)
+2026-03-04T13:30:36.063Z eslint:rules Loading rule 'indent' (remaining=287)
+2026-03-04T13:30:36.065Z eslint:rules Loading rule 'init-declarations' (remaining=286)
+2026-03-04T13:30:36.067Z eslint:rules Loading rule 'key-spacing' (remaining=285)
+2026-03-04T13:30:36.069Z eslint:rules Loading rule 'keyword-spacing' (remaining=284)
+2026-03-04T13:30:36.071Z eslint:rules Loading rule 'lines-around-comment' (remaining=283)
+2026-03-04T13:30:36.073Z eslint:rules Loading rule 'lines-between-class-members' (remaining=282)
+2026-03-04T13:30:36.075Z eslint:rules Loading rule 'max-params' (remaining=281)
+2026-03-04T13:30:36.100Z eslint:rules Loading rule 'no-dupe-class-members' (remaining=280)
+2026-03-04T13:30:36.105Z eslint:rules Loading rule 'no-empty-function' (remaining=279)
+2026-03-04T13:30:36.109Z eslint:rules Loading rule 'no-extra-parens' (remaining=278)
+2026-03-04T13:30:36.111Z eslint:rules Loading rule 'no-extra-semi' (remaining=277)
+2026-03-04T13:30:36.129Z eslint:rules Loading rule 'no-invalid-this' (remaining=276)
+2026-03-04T13:30:36.132Z eslint:rules Loading rule 'no-loop-func' (remaining=275)
+2026-03-04T13:30:36.133Z eslint:rules Loading rule 'no-loss-of-precision' (remaining=274)
+2026-03-04T13:30:36.134Z eslint:rules Loading rule 'no-magic-numbers' (remaining=273)
+2026-03-04T13:30:36.160Z eslint:rules Loading rule 'no-restricted-imports' (remaining=272)
+2026-03-04T13:30:36.221Z eslint:rules Loading rule 'no-unused-expressions' (remaining=271)
+2026-03-04T13:30:36.225Z eslint:rules Loading rule 'no-useless-constructor' (remaining=270)
+2026-03-04T13:30:36.236Z eslint:rules Loading rule 'object-curly-spacing' (remaining=269)
+2026-03-04T13:30:36.243Z eslint:rules Loading rule 'prefer-destructuring' (remaining=268)
+2026-03-04T13:30:36.293Z eslint:rules Loading rule 'quotes' (remaining=267)
+2026-03-04T13:30:36.328Z eslint:rules Loading rule 'semi' (remaining=266)
+2026-03-04T13:30:36.338Z eslint:rules Loading rule 'space-before-blocks' (remaining=265)
+2026-03-04T13:30:36.342Z eslint:rules Loading rule 'space-infix-ops' (remaining=264)
+2026-03-04T13:30:36.402Z eslintrc:config-array-factory Loading {extends:"airbnb"} relative to 
+2026-03-04T13:30:36.404Z eslintrc:config-array-factory Loaded: eslint-config-airbnb@19.0.4 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js)
+2026-03-04T13:30:36.404Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:36.407Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\index.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:36.407Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:36.407Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js)
+2026-03-04T13:30:36.407Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.410Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\best-practices.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.410Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\best-practices.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.410Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\best-practices.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\best-practices.js)
+2026-03-04T13:30:36.410Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\best-practices.js
+2026-03-04T13:30:36.411Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\errors.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.411Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\errors.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.411Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\errors.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\errors.js)
+2026-03-04T13:30:36.411Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\errors.js
+2026-03-04T13:30:36.412Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\node.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.413Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\node.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.413Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\node.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\node.js)
+2026-03-04T13:30:36.413Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\node.js
+2026-03-04T13:30:36.413Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\style.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.414Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\style.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.414Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\style.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\style.js)
+2026-03-04T13:30:36.414Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\style.js
+2026-03-04T13:30:36.421Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\variables.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.421Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\variables.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.421Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\variables.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\variables.js)
+2026-03-04T13:30:36.421Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\variables.js
+2026-03-04T13:30:36.424Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\es6.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.424Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\es6.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.424Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\es6.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\es6.js)
+2026-03-04T13:30:36.424Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\es6.js
+2026-03-04T13:30:36.425Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\imports.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.426Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\imports.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.426Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\imports.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\imports.js)
+2026-03-04T13:30:36.426Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\imports.js
+2026-03-04T13:30:36.427Z eslintrc:config-array-factory Loading plugin "import" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\imports.js
+2026-03-04T13:30:36.429Z eslintrc:config-array-factory Loaded: eslint-plugin-import@2.29.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-import\lib\index.js)
+2026-03-04T13:30:36.703Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-import\lib\index.js loaded in: 274ms
+2026-03-04T13:30:36.704Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-base\\rules\\strict.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.704Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\strict.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\index.js
+2026-03-04T13:30:36.704Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\strict.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\strict.js)
+2026-03-04T13:30:36.704Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-base\rules\strict.js
+2026-03-04T13:30:36.705Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb\\rules\\react.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:36.705Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:36.705Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react.js)
+2026-03-04T13:30:36.705Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react.js
+2026-03-04T13:30:36.711Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react.js
+2026-03-04T13:30:36.712Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.057Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 345ms
+2026-03-04T13:30:37.057Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb\\rules\\react-a11y.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:37.057Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\index.js
+2026-03-04T13:30:37.057Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js)
+2026-03-04T13:30:37.057Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js
+2026-03-04T13:30:37.058Z eslintrc:config-array-factory Loading plugin "jsx-a11y" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js
+2026-03-04T13:30:37.060Z eslintrc:config-array-factory Loaded: eslint-plugin-jsx-a11y@6.8.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-jsx-a11y\lib\index.js)
+2026-03-04T13:30:37.429Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-jsx-a11y\lib\index.js loaded in: 369ms
+2026-03-04T13:30:37.429Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-a11y.js
+2026-03-04T13:30:37.430Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.430Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.430Z eslintrc:config-array-factory Loading {extends:"airbnb-typescript"} relative to 
+2026-03-04T13:30:37.431Z eslintrc:config-array-factory Loaded: eslint-config-airbnb-typescript@17.1.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\index.js)
+2026-03-04T13:30:37.431Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\index.js
+2026-03-04T13:30:37.432Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb-typescript\\lib\\shared.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\index.js
+2026-03-04T13:30:37.433Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\index.js
+2026-03-04T13:30:37.433Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js)
+2026-03-04T13:30:37.433Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js
+2026-03-04T13:30:37.436Z eslintrc:config-array-factory Loading parser "@typescript-eslint/parser" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js
+2026-03-04T13:30:37.437Z eslintrc:config-array-factory Loaded: @typescript-eslint/parser@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\parser\dist\index.js)
+2026-03-04T13:30:37.437Z eslintrc:config-array-factory Loading plugin "@typescript-eslint" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb-typescript\lib\shared.js
+2026-03-04T13:30:37.437Z eslintrc:config-array-factory Loaded: @typescript-eslint/eslint-plugin@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js)
+2026-03-04T13:30:37.437Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.439Z eslintrc:config-array-factory Loading {extends:"airbnb/hooks"} relative to 
+2026-03-04T13:30:37.439Z eslintrc:config-array-factory package.json was not found: Package subpath './hooks/package.json' is not defined by "exports" in C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\package.json
+2026-03-04T13:30:37.439Z eslintrc:config-array-factory Loaded: eslint-config-airbnb/hooks (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\hooks.js)
+2026-03-04T13:30:37.439Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\hooks.js
+2026-03-04T13:30:37.440Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-airbnb\\rules\\react-hooks.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\hooks.js
+2026-03-04T13:30:37.441Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-hooks.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\hooks.js
+2026-03-04T13:30:37.441Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-hooks.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-hooks.js)
+2026-03-04T13:30:37.441Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-hooks.js
+2026-03-04T13:30:37.441Z eslintrc:config-array-factory Loading plugin "react-hooks" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-airbnb\rules\react-hooks.js
+2026-03-04T13:30:37.443Z eslintrc:config-array-factory Loaded: eslint-plugin-react-hooks@4.6.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js)
+2026-03-04T13:30:37.444Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js loaded in: 1ms
+2026-03-04T13:30:37.444Z eslintrc:config-array-factory Loading {extends:"plugin:react/recommended"} relative to 
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loading plugin "react" from 
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loading {extends:"plugin:@typescript-eslint/recommended"} relative to 
+2026-03-04T13:30:37.445Z eslintrc:config-array-factory Loading plugin "@typescript-eslint" from 
+2026-03-04T13:30:37.446Z eslintrc:config-array-factory Loaded: @typescript-eslint/eslint-plugin@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js)
+2026-03-04T13:30:37.446Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.446Z eslintrc:config-array-factory Loading {extends:"./configs/base"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.447Z eslintrc:config-array-factory package.json was not found: Cannot find module './configs/base/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.447Z eslintrc:config-array-factory Loaded: ./configs/base (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js)
+2026-03-04T13:30:37.447Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.448Z eslintrc:config-array-factory Loading parser "@typescript-eslint/parser" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.449Z eslintrc:config-array-factory Loaded: @typescript-eslint/parser@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\parser\dist\index.js)
+2026-03-04T13:30:37.449Z eslintrc:config-array-factory Loading plugin "@typescript-eslint" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.449Z eslintrc:config-array-factory Loaded: @typescript-eslint/eslint-plugin@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js)
+2026-03-04T13:30:37.450Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.450Z eslintrc:config-array-factory Loading {extends:"./configs/eslint-recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.450Z eslintrc:config-array-factory package.json was not found: Cannot find module './configs/eslint-recommended/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.450Z eslintrc:config-array-factory Loaded: ./configs/eslint-recommended (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\eslint-recommended.js)
+2026-03-04T13:30:37.450Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\eslint-recommended.js
+2026-03-04T13:30:37.451Z eslintrc:config-array-factory Loading {extends:"next/core-web-vitals"} relative to 
+2026-03-04T13:30:37.452Z eslintrc:config-array-factory package.json was not found: Cannot find module 'eslint-config-next/core-web-vitals/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\__placeholder__.js
+2026-03-04T13:30:37.452Z eslintrc:config-array-factory Loaded: eslint-config-next/core-web-vitals (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js)
+2026-03-04T13:30:37.452Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js
+2026-03-04T13:30:37.453Z eslintrc:config-array-factory Loading {extends:"C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-next\\index.js"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js
+2026-03-04T13:30:37.453Z eslintrc:config-array-factory package.json was not found: Cannot find module 'C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js
+2026-03-04T13:30:37.453Z eslintrc:config-array-factory Loaded: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js)
+2026-03-04T13:30:37.453Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.461Z eslintrc:config-array-factory Loading {extends:"plugin:react/recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.461Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.461Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.461Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading {extends:"plugin:react-hooks/recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading plugin "react-hooks" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loaded: eslint-plugin-react-hooks@4.6.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js)
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js loaded in: 0ms
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading plugin "react-hooks" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loaded: eslint-plugin-react-hooks@4.6.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js)
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react-hooks\index.js loaded in: 0ms
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading {extends:"plugin:@next/next/recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.462Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.464Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.501Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 37ms
+2026-03-04T13:30:37.501Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js
+2026-03-04T13:30:37.501Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.501Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.501Z eslintrc:config-array-factory Loading parser "./parser.js" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.502Z eslintrc:config-array-factory package.json was not found: Cannot find module './parser.js/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.502Z eslintrc:config-array-factory Loaded: ./parser.js (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\parser.js)
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loading plugin "import" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loaded: eslint-plugin-import@2.29.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-import\lib\index.js)
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-import\lib\index.js loaded in: 0ms
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loading plugin "react" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loaded: eslint-plugin-react@7.34.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js)
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-react\index.js loaded in: 0ms
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loading plugin "jsx-a11y" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Loaded: eslint-plugin-jsx-a11y@6.8.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-jsx-a11y\lib\index.js)
+2026-03-04T13:30:37.648Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-jsx-a11y\lib\index.js loaded in: 0ms
+2026-03-04T13:30:37.649Z eslintrc:config-array-factory Loading parser "@typescript-eslint/parser" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\index.js
+2026-03-04T13:30:37.650Z eslintrc:config-array-factory Loaded: @typescript-eslint/parser@8.56.1 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\node_modules\@typescript-eslint\parser\dist\index.js)
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading {extends:"plugin:@next/next/core-web-vitals"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\core-web-vitals.js
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading {extends:"plugin:@next/next/recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.936Z eslintrc:config-array-factory Loading plugin "@next/next" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory Loaded: @next/eslint-plugin-next@15.1.7 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js)
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@next\eslint-plugin-next\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory Loading {extends:"next/typescript"} relative to 
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory package.json was not found: Cannot find module 'eslint-config-next/typescript/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\__placeholder__.js
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory Loaded: eslint-config-next/typescript (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\typescript.js)
+2026-03-04T13:30:37.937Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\typescript.js
+2026-03-04T13:30:37.938Z eslintrc:config-array-factory Loading {extends:"plugin:@typescript-eslint/recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\typescript.js
+2026-03-04T13:30:37.938Z eslintrc:config-array-factory Loading plugin "@typescript-eslint" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-next\typescript.js
+2026-03-04T13:30:37.938Z eslintrc:config-array-factory Loaded: @typescript-eslint/eslint-plugin@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js)
+2026-03-04T13:30:37.938Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.939Z eslintrc:config-array-factory Loading {extends:"./configs/base"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.939Z eslintrc:config-array-factory package.json was not found: Cannot find module './configs/base/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.939Z eslintrc:config-array-factory Loaded: ./configs/base (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js)
+2026-03-04T13:30:37.939Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.939Z eslintrc:config-array-factory Loading parser "@typescript-eslint/parser" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.940Z eslintrc:config-array-factory Loaded: @typescript-eslint/parser@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\parser\dist\index.js)
+2026-03-04T13:30:37.940Z eslintrc:config-array-factory Loading plugin "@typescript-eslint" from C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\base.js
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory Loaded: @typescript-eslint/eslint-plugin@6.21.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js)
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js loaded in: 0ms
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory Loading {extends:"./configs/eslint-recommended"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory package.json was not found: Cannot find module './configs/eslint-recommended/package.json'
+Require stack:
+- C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\index.js
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory Loaded: ./configs/eslint-recommended (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\eslint-recommended.js)
+2026-03-04T13:30:37.941Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\configs\eslint-recommended.js
+2026-03-04T13:30:37.942Z eslintrc:config-array-factory Loading {extends:"plugin:prettier/recommended"} relative to 
+2026-03-04T13:30:37.942Z eslintrc:config-array-factory Loading plugin "prettier" from 
+2026-03-04T13:30:37.942Z eslintrc:config-array-factory Loaded: eslint-plugin-prettier@5.1.3 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js)
+2026-03-04T13:30:37.942Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js loaded in: 0ms
+2026-03-04T13:30:37.943Z eslintrc:config-array-factory Loading {extends:"prettier"} relative to C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js
+2026-03-04T13:30:37.944Z eslintrc:config-array-factory Loaded: eslint-config-prettier@9.1.0 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-prettier\index.js)
+2026-03-04T13:30:37.944Z eslintrc:config-array-factory Loading JS config file: C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-config-prettier\index.js
+2026-03-04T13:30:37.945Z eslintrc:config-array-factory Loading plugin "prettier" from C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js
+2026-03-04T13:30:37.946Z eslintrc:config-array-factory Loaded: eslint-plugin-prettier@5.1.3 (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js)
+2026-03-04T13:30:37.946Z eslintrc:config-array-factory Plugin C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint-plugin-prettier\eslint-plugin-prettier.js loaded in: 0ms
+2026-03-04T13:30:37.947Z eslintrc:flat-compat Translating environment: node
+2026-03-04T13:30:37.947Z eslintrc:flat-compat Translating environment: es6
+2026-03-04T13:30:37.947Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.947Z eslintrc:flat-compat Translating plugin: import
+2026-03-04T13:30:37.947Z eslintrc:flat-compat Resolving plugin 'import relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating environment: es6
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: jsx-a11y
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'jsx-a11y relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving parser 'undefined' relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: @typescript-eslint
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin '@typescript-eslint relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react-hooks
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react-hooks relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving parser 'undefined' relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: @typescript-eslint
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin '@typescript-eslint relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: react-hooks
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin 'react-hooks relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Translating plugin: @next/next
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving plugin '@next/next relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.948Z eslintrc:flat-compat Resolving parser 'undefined' relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Translating plugin: import
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Resolving plugin 'import relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Translating plugin: react
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Resolving plugin 'react relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Translating plugin: jsx-a11y
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Resolving plugin 'jsx-a11y relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.949Z eslintrc:flat-compat Translating environment: browser
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating environment: node
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Resolving parser 'undefined' relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating plugin: @next/next
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Resolving plugin '@next/next relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating plugin: @next/next
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Resolving plugin '@next/next relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Resolving parser 'undefined' relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.952Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.953Z eslintrc:flat-compat Translating plugin: @typescript-eslint
+2026-03-04T13:30:37.953Z eslintrc:flat-compat Resolving plugin '@typescript-eslint relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.953Z eslintrc:flat-compat Translating plugins: [object Object]
+2026-03-04T13:30:37.953Z eslintrc:flat-compat Translating plugin: prettier
+2026-03-04T13:30:37.953Z eslintrc:flat-compat Resolving plugin 'prettier relative to C:\Users\DELL\Desktop\webapp-v2\__placeholder.js
+2026-03-04T13:30:37.953Z eslint:config-loader Config file C:\Users\DELL\Desktop\webapp-v2\eslint.config.mjs is not empty
+2026-03-04T13:30:37.954Z eslint:eslint 1 file(s) found in 2620 ms
+2026-03-04T13:30:37.954Z eslint:eslint Linting in single-thread mode.
+2026-03-04T13:30:37.954Z eslint:config-loader Looking up cached config for C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:37.954Z eslint:config-loader [Legacy]: Looking up cached config for C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard
+2026-03-04T13:30:38.141Z eslint:rules Loading rule 'accessor-pairs' (remaining=263)
+2026-03-04T13:30:38.142Z eslint:rules Loading rule 'array-callback-return' (remaining=262)
+2026-03-04T13:30:38.144Z eslint:rules Loading rule 'block-scoped-var' (remaining=261)
+2026-03-04T13:30:38.146Z eslint:rules Loading rule 'complexity' (remaining=260)
+2026-03-04T13:30:38.148Z eslint:rules Loading rule 'class-methods-use-this' (remaining=259)
+2026-03-04T13:30:38.148Z eslint:rules Loading rule 'consistent-return' (remaining=258)
+2026-03-04T13:30:38.149Z eslint:rules Loading rule 'curly' (remaining=257)
+2026-03-04T13:30:38.150Z eslint:rules Loading rule 'default-case' (remaining=256)
+2026-03-04T13:30:38.151Z eslint:rules Loading rule 'default-case-last' (remaining=255)
+2026-03-04T13:30:38.151Z eslint:rules Loading rule 'default-param-last' (remaining=254)
+2026-03-04T13:30:38.152Z eslint:rules Loading rule 'dot-location' (remaining=253)
+2026-03-04T13:30:38.153Z eslint:rules Loading rule 'eqeqeq' (remaining=252)
+2026-03-04T13:30:38.154Z eslint:rules Loading rule 'grouped-accessor-pairs' (remaining=251)
+2026-03-04T13:30:38.155Z eslint:rules Loading rule 'guard-for-in' (remaining=250)
+2026-03-04T13:30:38.156Z eslint:rules Loading rule 'max-classes-per-file' (remaining=249)
+2026-03-04T13:30:38.156Z eslint:rules Loading rule 'no-alert' (remaining=248)
+2026-03-04T13:30:38.157Z eslint:rules Loading rule 'no-caller' (remaining=247)
+2026-03-04T13:30:38.158Z eslint:rules Loading rule 'no-case-declarations' (remaining=246)
+2026-03-04T13:30:38.158Z eslint:rules Loading rule 'no-constructor-return' (remaining=245)
+2026-03-04T13:30:38.159Z eslint:rules Loading rule 'no-div-regex' (remaining=244)
+2026-03-04T13:30:38.160Z eslint:rules Loading rule 'no-else-return' (remaining=243)
+2026-03-04T13:30:38.161Z eslint:rules Loading rule 'no-empty-pattern' (remaining=242)
+2026-03-04T13:30:38.162Z eslint:rules Loading rule 'no-eq-null' (remaining=241)
+2026-03-04T13:30:38.162Z eslint:rules Loading rule 'no-eval' (remaining=240)
+2026-03-04T13:30:38.163Z eslint:rules Loading rule 'no-extend-native' (remaining=239)
+2026-03-04T13:30:38.164Z eslint:rules Loading rule 'no-extra-bind' (remaining=238)
+2026-03-04T13:30:38.165Z eslint:rules Loading rule 'no-extra-label' (remaining=237)
+2026-03-04T13:30:38.165Z eslint:rules Loading rule 'no-fallthrough' (remaining=236)
+2026-03-04T13:30:38.166Z eslint:rules Loading rule 'no-floating-decimal' (remaining=235)
+2026-03-04T13:30:38.167Z eslint:rules Loading rule 'no-global-assign' (remaining=234)
+2026-03-04T13:30:38.167Z eslint:rules Loading rule 'no-native-reassign' (remaining=233)
+2026-03-04T13:30:38.168Z eslint:rules Loading rule 'no-implicit-coercion' (remaining=232)
+2026-03-04T13:30:38.169Z eslint:rules Loading rule 'no-implicit-globals' (remaining=231)
+2026-03-04T13:30:38.170Z eslint:rules Loading rule 'no-implied-eval' (remaining=230)
+2026-03-04T13:30:38.171Z eslint:rules Loading rule 'no-iterator' (remaining=229)
+2026-03-04T13:30:38.172Z eslint:rules Loading rule 'no-labels' (remaining=228)
+2026-03-04T13:30:38.172Z eslint:rules Loading rule 'no-lone-blocks' (remaining=227)
+2026-03-04T13:30:38.173Z eslint:rules Loading rule 'no-multi-spaces' (remaining=226)
+2026-03-04T13:30:38.174Z eslint:rules Loading rule 'no-multi-str' (remaining=225)
+2026-03-04T13:30:38.175Z eslint:rules Loading rule 'no-new' (remaining=224)
+2026-03-04T13:30:38.175Z eslint:rules Loading rule 'no-new-func' (remaining=223)
+2026-03-04T13:30:38.176Z eslint:rules Loading rule 'no-new-wrappers' (remaining=222)
+2026-03-04T13:30:38.177Z eslint:rules Loading rule 'no-nonoctal-decimal-escape' (remaining=221)
+2026-03-04T13:30:38.178Z eslint:rules Loading rule 'no-octal' (remaining=220)
+2026-03-04T13:30:38.179Z eslint:rules Loading rule 'no-octal-escape' (remaining=219)
+2026-03-04T13:30:38.180Z eslint:rules Loading rule 'no-param-reassign' (remaining=218)
+2026-03-04T13:30:38.180Z eslint:rules Loading rule 'no-proto' (remaining=217)
+2026-03-04T13:30:38.181Z eslint:rules Loading rule 'no-redeclare' (remaining=216)
+2026-03-04T13:30:38.182Z eslint:rules Loading rule 'no-restricted-properties' (remaining=215)
+2026-03-04T13:30:38.183Z eslint:rules Loading rule 'no-return-assign' (remaining=214)
+2026-03-04T13:30:38.183Z eslint:rules Loading rule 'no-return-await' (remaining=213)
+2026-03-04T13:30:38.184Z eslint:rules Loading rule 'no-script-url' (remaining=212)
+2026-03-04T13:30:38.185Z eslint:rules Loading rule 'no-self-assign' (remaining=211)
+2026-03-04T13:30:38.185Z eslint:rules Loading rule 'no-self-compare' (remaining=210)
+2026-03-04T13:30:38.186Z eslint:rules Loading rule 'no-sequences' (remaining=209)
+2026-03-04T13:30:38.187Z eslint:rules Loading rule 'no-throw-literal' (remaining=208)
+2026-03-04T13:30:38.187Z eslint:rules Loading rule 'no-unmodified-loop-condition' (remaining=207)
+2026-03-04T13:30:38.188Z eslint:rules Loading rule 'no-unused-labels' (remaining=206)
+2026-03-04T13:30:38.189Z eslint:rules Loading rule 'no-useless-call' (remaining=205)
+2026-03-04T13:30:38.190Z eslint:rules Loading rule 'no-useless-catch' (remaining=204)
+2026-03-04T13:30:38.190Z eslint:rules Loading rule 'no-useless-concat' (remaining=203)
+2026-03-04T13:30:38.191Z eslint:rules Loading rule 'no-useless-escape' (remaining=202)
+2026-03-04T13:30:38.192Z eslint:rules Loading rule 'no-useless-return' (remaining=201)
+2026-03-04T13:30:38.193Z eslint:rules Loading rule 'no-void' (remaining=200)
+2026-03-04T13:30:38.194Z eslint:rules Loading rule 'no-warning-comments' (remaining=199)
+2026-03-04T13:30:38.197Z eslint:rules Loading rule 'no-with' (remaining=198)
+2026-03-04T13:30:38.198Z eslint:rules Loading rule 'prefer-promise-reject-errors' (remaining=197)
+2026-03-04T13:30:38.199Z eslint:rules Loading rule 'prefer-named-capture-group' (remaining=196)
+2026-03-04T13:30:38.201Z eslint:rules Loading rule 'prefer-regex-literals' (remaining=195)
+2026-03-04T13:30:38.203Z eslint:rules Loading rule 'radix' (remaining=194)
+2026-03-04T13:30:38.204Z eslint:rules Loading rule 'require-await' (remaining=193)
+2026-03-04T13:30:38.205Z eslint:rules Loading rule 'require-unicode-regexp' (remaining=192)
+2026-03-04T13:30:38.206Z eslint:rules Loading rule 'vars-on-top' (remaining=191)
+2026-03-04T13:30:38.207Z eslint:rules Loading rule 'wrap-iife' (remaining=190)
+2026-03-04T13:30:38.208Z eslint:rules Loading rule 'yoda' (remaining=189)
+2026-03-04T13:30:38.209Z eslint:rules Loading rule 'for-direction' (remaining=188)
+2026-03-04T13:30:38.211Z eslint:rules Loading rule 'getter-return' (remaining=187)
+2026-03-04T13:30:38.212Z eslint:rules Loading rule 'no-async-promise-executor' (remaining=186)
+2026-03-04T13:30:38.213Z eslint:rules Loading rule 'no-await-in-loop' (remaining=185)
+2026-03-04T13:30:38.213Z eslint:rules Loading rule 'no-compare-neg-zero' (remaining=184)
+2026-03-04T13:30:38.214Z eslint:rules Loading rule 'no-cond-assign' (remaining=183)
+2026-03-04T13:30:38.215Z eslint:rules Loading rule 'no-console' (remaining=182)
+2026-03-04T13:30:38.215Z eslint:rules Loading rule 'no-constant-condition' (remaining=181)
+2026-03-04T13:30:38.216Z eslint:rules Loading rule 'no-control-regex' (remaining=180)
+2026-03-04T13:30:38.217Z eslint:rules Loading rule 'no-debugger' (remaining=179)
+2026-03-04T13:30:38.218Z eslint:rules Loading rule 'no-dupe-args' (remaining=178)
+2026-03-04T13:30:38.218Z eslint:rules Loading rule 'no-dupe-else-if' (remaining=177)
+2026-03-04T13:30:38.219Z eslint:rules Loading rule 'no-dupe-keys' (remaining=176)
+2026-03-04T13:30:38.220Z eslint:rules Loading rule 'no-duplicate-case' (remaining=175)
+2026-03-04T13:30:38.220Z eslint:rules Loading rule 'no-empty' (remaining=174)
+2026-03-04T13:30:38.221Z eslint:rules Loading rule 'no-empty-character-class' (remaining=173)
+2026-03-04T13:30:38.222Z eslint:rules Loading rule 'no-ex-assign' (remaining=172)
+2026-03-04T13:30:38.223Z eslint:rules Loading rule 'no-extra-boolean-cast' (remaining=171)
+2026-03-04T13:30:38.224Z eslint:rules Loading rule 'no-func-assign' (remaining=170)
+2026-03-04T13:30:38.225Z eslint:rules Loading rule 'no-import-assign' (remaining=169)
+2026-03-04T13:30:38.227Z eslint:rules Loading rule 'no-inner-declarations' (remaining=168)
+2026-03-04T13:30:38.228Z eslint:rules Loading rule 'no-invalid-regexp' (remaining=167)
+2026-03-04T13:30:38.229Z eslint:rules Loading rule 'no-irregular-whitespace' (remaining=166)
+2026-03-04T13:30:38.230Z eslint:rules Loading rule 'no-misleading-character-class' (remaining=165)
+2026-03-04T13:30:38.235Z eslint:rules Loading rule 'no-obj-calls' (remaining=164)
+2026-03-04T13:30:38.236Z eslint:rules Loading rule 'no-promise-executor-return' (remaining=163)
+2026-03-04T13:30:38.237Z eslint:rules Loading rule 'no-prototype-builtins' (remaining=162)
+2026-03-04T13:30:38.238Z eslint:rules Loading rule 'no-regex-spaces' (remaining=161)
+2026-03-04T13:30:38.239Z eslint:rules Loading rule 'no-setter-return' (remaining=160)
+2026-03-04T13:30:38.239Z eslint:rules Loading rule 'no-sparse-arrays' (remaining=159)
+2026-03-04T13:30:38.240Z eslint:rules Loading rule 'no-template-curly-in-string' (remaining=158)
+2026-03-04T13:30:38.241Z eslint:rules Loading rule 'no-unexpected-multiline' (remaining=157)
+2026-03-04T13:30:38.242Z eslint:rules Loading rule 'no-unreachable' (remaining=156)
+2026-03-04T13:30:38.243Z eslint:rules Loading rule 'no-unreachable-loop' (remaining=155)
+2026-03-04T13:30:38.244Z eslint:rules Loading rule 'no-unsafe-finally' (remaining=154)
+2026-03-04T13:30:38.245Z eslint:rules Loading rule 'no-unsafe-negation' (remaining=153)
+2026-03-04T13:30:38.246Z eslint:rules Loading rule 'no-unsafe-optional-chaining' (remaining=152)
+2026-03-04T13:30:38.246Z eslint:rules Loading rule 'no-unused-private-class-members' (remaining=151)
+2026-03-04T13:30:38.247Z eslint:rules Loading rule 'no-useless-backreference' (remaining=150)
+2026-03-04T13:30:38.248Z eslint:rules Loading rule 'no-negated-in-lhs' (remaining=149)
+2026-03-04T13:30:38.249Z eslint:rules Loading rule 'require-atomic-updates' (remaining=148)
+2026-03-04T13:30:38.250Z eslint:rules Loading rule 'use-isnan' (remaining=147)
+2026-03-04T13:30:38.251Z eslint:rules Loading rule 'valid-typeof' (remaining=146)
+2026-03-04T13:30:38.251Z eslint:rules Loading rule 'callback-return' (remaining=145)
+2026-03-04T13:30:38.252Z eslint:rules Loading rule 'global-require' (remaining=144)
+2026-03-04T13:30:38.253Z eslint:rules Loading rule 'handle-callback-err' (remaining=143)
+2026-03-04T13:30:38.253Z eslint:rules Loading rule 'no-buffer-constructor' (remaining=142)
+2026-03-04T13:30:38.254Z eslint:rules Loading rule 'no-mixed-requires' (remaining=141)
+2026-03-04T13:30:38.255Z eslint:rules Loading rule 'no-new-require' (remaining=140)
+2026-03-04T13:30:38.255Z eslint:rules Loading rule 'no-path-concat' (remaining=139)
+2026-03-04T13:30:38.256Z eslint:rules Loading rule 'no-process-env' (remaining=138)
+2026-03-04T13:30:38.257Z eslint:rules Loading rule 'no-process-exit' (remaining=137)
+2026-03-04T13:30:38.258Z eslint:rules Loading rule 'no-restricted-modules' (remaining=136)
+2026-03-04T13:30:38.259Z eslint:rules Loading rule 'no-sync' (remaining=135)
+2026-03-04T13:30:38.259Z eslint:rules Loading rule 'array-bracket-newline' (remaining=134)
+2026-03-04T13:30:38.260Z eslint:rules Loading rule 'array-element-newline' (remaining=133)
+2026-03-04T13:30:38.261Z eslint:rules Loading rule 'array-bracket-spacing' (remaining=132)
+2026-03-04T13:30:38.261Z eslint:rules Loading rule 'camelcase' (remaining=131)
+2026-03-04T13:30:38.262Z eslint:rules Loading rule 'capitalized-comments' (remaining=130)
+2026-03-04T13:30:38.263Z eslint:rules Loading rule 'comma-spacing' (remaining=129)
+2026-03-04T13:30:38.264Z eslint:rules Loading rule 'comma-style' (remaining=128)
+2026-03-04T13:30:38.265Z eslint:rules Loading rule 'computed-property-spacing' (remaining=127)
+2026-03-04T13:30:38.265Z eslint:rules Loading rule 'consistent-this' (remaining=126)
+2026-03-04T13:30:38.266Z eslint:rules Loading rule 'eol-last' (remaining=125)
+2026-03-04T13:30:38.267Z eslint:rules Loading rule 'function-call-argument-newline' (remaining=124)
+2026-03-04T13:30:38.267Z eslint:rules Loading rule 'func-call-spacing' (remaining=123)
+2026-03-04T13:30:38.268Z eslint:rules Loading rule 'func-name-matching' (remaining=122)
+2026-03-04T13:30:38.269Z eslint:rules Loading rule 'func-names' (remaining=121)
+2026-03-04T13:30:38.270Z eslint:rules Loading rule 'func-style' (remaining=120)
+2026-03-04T13:30:38.271Z eslint:rules Loading rule 'function-paren-newline' (remaining=119)
+2026-03-04T13:30:38.272Z eslint:rules Loading rule 'id-denylist' (remaining=118)
+2026-03-04T13:30:38.273Z eslint:rules Loading rule 'id-length' (remaining=117)
+2026-03-04T13:30:38.274Z eslint:rules Loading rule 'id-match' (remaining=116)
+2026-03-04T13:30:38.274Z eslint:rules Loading rule 'implicit-arrow-linebreak' (remaining=115)
+2026-03-04T13:30:38.275Z eslint:rules Loading rule 'jsx-quotes' (remaining=114)
+2026-03-04T13:30:38.276Z eslint:rules Loading rule 'line-comment-position' (remaining=113)
+2026-03-04T13:30:38.277Z eslint:rules Loading rule 'linebreak-style' (remaining=112)
+2026-03-04T13:30:38.277Z eslint:rules Loading rule 'lines-around-directive' (remaining=111)
+2026-03-04T13:30:38.278Z eslint:rules Loading rule 'max-depth' (remaining=110)
+2026-03-04T13:30:38.279Z eslint:rules Loading rule 'max-len' (remaining=109)
+2026-03-04T13:30:38.280Z eslint:rules Loading rule 'max-lines' (remaining=108)
+2026-03-04T13:30:38.281Z eslint:rules Loading rule 'max-lines-per-function' (remaining=107)
+2026-03-04T13:30:38.282Z eslint:rules Loading rule 'max-nested-callbacks' (remaining=106)
+2026-03-04T13:30:38.283Z eslint:rules Loading rule 'max-statements' (remaining=105)
+2026-03-04T13:30:38.284Z eslint:rules Loading rule 'max-statements-per-line' (remaining=104)
+2026-03-04T13:30:38.285Z eslint:rules Loading rule 'multiline-comment-style' (remaining=103)
+2026-03-04T13:30:38.286Z eslint:rules Loading rule 'multiline-ternary' (remaining=102)
+2026-03-04T13:30:38.287Z eslint:rules Loading rule 'new-cap' (remaining=101)
+2026-03-04T13:30:38.289Z eslint:rules Loading rule 'new-parens' (remaining=100)
+2026-03-04T13:30:38.290Z eslint:rules Loading rule 'newline-after-var' (remaining=99)
+2026-03-04T13:30:38.291Z eslint:rules Loading rule 'newline-before-return' (remaining=98)
+2026-03-04T13:30:38.292Z eslint:rules Loading rule 'newline-per-chained-call' (remaining=97)
+2026-03-04T13:30:38.293Z eslint:rules Loading rule 'no-array-constructor' (remaining=96)
+2026-03-04T13:30:38.294Z eslint:rules Loading rule 'no-bitwise' (remaining=95)
+2026-03-04T13:30:38.295Z eslint:rules Loading rule 'no-continue' (remaining=94)
+2026-03-04T13:30:38.296Z eslint:rules Loading rule 'no-inline-comments' (remaining=93)
+2026-03-04T13:30:38.297Z eslint:rules Loading rule 'no-lonely-if' (remaining=92)
+2026-03-04T13:30:38.298Z eslint:rules Loading rule 'no-mixed-operators' (remaining=91)
+2026-03-04T13:30:38.298Z eslint:rules Loading rule 'no-mixed-spaces-and-tabs' (remaining=90)
+2026-03-04T13:30:38.299Z eslint:rules Loading rule 'no-multi-assign' (remaining=89)
+2026-03-04T13:30:38.300Z eslint:rules Loading rule 'no-multiple-empty-lines' (remaining=88)
+2026-03-04T13:30:38.301Z eslint:rules Loading rule 'no-negated-condition' (remaining=87)
+2026-03-04T13:30:38.303Z eslint:rules Loading rule 'no-nested-ternary' (remaining=86)
+2026-03-04T13:30:38.304Z eslint:rules Loading rule 'no-new-object' (remaining=85)
+2026-03-04T13:30:38.305Z eslint:rules Loading rule 'no-plusplus' (remaining=84)
+2026-03-04T13:30:38.306Z eslint:rules Loading rule 'no-restricted-syntax' (remaining=83)
+2026-03-04T13:30:38.308Z eslint:rules Loading rule 'no-spaced-func' (remaining=82)
+2026-03-04T13:30:38.308Z eslint:rules Loading rule 'no-tabs' (remaining=81)
+2026-03-04T13:30:38.309Z eslint:rules Loading rule 'no-ternary' (remaining=80)
+2026-03-04T13:30:38.310Z eslint:rules Loading rule 'no-trailing-spaces' (remaining=79)
+2026-03-04T13:30:38.311Z eslint:rules Loading rule 'no-underscore-dangle' (remaining=78)
+2026-03-04T13:30:38.312Z eslint:rules Loading rule 'no-unneeded-ternary' (remaining=77)
+2026-03-04T13:30:38.312Z eslint:rules Loading rule 'no-whitespace-before-property' (remaining=76)
+2026-03-04T13:30:38.313Z eslint:rules Loading rule 'nonblock-statement-body-position' (remaining=75)
+2026-03-04T13:30:38.314Z eslint:rules Loading rule 'object-curly-newline' (remaining=74)
+2026-03-04T13:30:38.315Z eslint:rules Loading rule 'object-property-newline' (remaining=73)
+2026-03-04T13:30:38.315Z eslint:rules Loading rule 'one-var' (remaining=72)
+2026-03-04T13:30:38.316Z eslint:rules Loading rule 'one-var-declaration-per-line' (remaining=71)
+2026-03-04T13:30:38.317Z eslint:rules Loading rule 'operator-assignment' (remaining=70)
+2026-03-04T13:30:38.318Z eslint:rules Loading rule 'operator-linebreak' (remaining=69)
+2026-03-04T13:30:38.318Z eslint:rules Loading rule 'padded-blocks' (remaining=68)
+2026-03-04T13:30:38.319Z eslint:rules Loading rule 'padding-line-between-statements' (remaining=67)
+2026-03-04T13:30:38.320Z eslint:rules Loading rule 'prefer-exponentiation-operator' (remaining=66)
+2026-03-04T13:30:38.322Z eslint:rules Loading rule 'prefer-object-spread' (remaining=65)
+2026-03-04T13:30:38.323Z eslint:rules Loading rule 'quote-props' (remaining=64)
+2026-03-04T13:30:38.325Z eslint:rules Loading rule 'semi-spacing' (remaining=63)
+2026-03-04T13:30:38.326Z eslint:rules Loading rule 'semi-style' (remaining=62)
+2026-03-04T13:30:38.327Z eslint:rules Loading rule 'sort-keys' (remaining=61)
+2026-03-04T13:30:38.329Z eslint:rules Loading rule 'sort-vars' (remaining=60)
+2026-03-04T13:30:38.330Z eslint:rules Loading rule 'space-before-function-paren' (remaining=59)
+2026-03-04T13:30:38.330Z eslint:rules Loading rule 'space-in-parens' (remaining=58)
+2026-03-04T13:30:38.331Z eslint:rules Loading rule 'space-unary-ops' (remaining=57)
+2026-03-04T13:30:38.332Z eslint:rules Loading rule 'spaced-comment' (remaining=56)
+2026-03-04T13:30:38.333Z eslint:rules Loading rule 'switch-colon-spacing' (remaining=55)
+2026-03-04T13:30:38.334Z eslint:rules Loading rule 'template-tag-spacing' (remaining=54)
+2026-03-04T13:30:38.335Z eslint:rules Loading rule 'unicode-bom' (remaining=53)
+2026-03-04T13:30:38.336Z eslint:rules Loading rule 'wrap-regex' (remaining=52)
+2026-03-04T13:30:38.337Z eslint:rules Loading rule 'no-catch-shadow' (remaining=51)
+2026-03-04T13:30:38.337Z eslint:rules Loading rule 'no-delete-var' (remaining=50)
+2026-03-04T13:30:38.338Z eslint:rules Loading rule 'no-label-var' (remaining=49)
+2026-03-04T13:30:38.338Z eslint:rules Loading rule 'no-restricted-globals' (remaining=48)
+2026-03-04T13:30:38.339Z eslint:rules Loading rule 'no-shadow' (remaining=47)
+2026-03-04T13:30:38.340Z eslint:rules Loading rule 'no-shadow-restricted-names' (remaining=46)
+2026-03-04T13:30:38.341Z eslint:rules Loading rule 'no-undef' (remaining=45)
+2026-03-04T13:30:38.341Z eslint:rules Loading rule 'no-undef-init' (remaining=44)
+2026-03-04T13:30:38.342Z eslint:rules Loading rule 'no-undefined' (remaining=43)
+2026-03-04T13:30:38.343Z eslint:rules Loading rule 'no-unused-vars' (remaining=42)
+2026-03-04T13:30:38.344Z eslint:rules Loading rule 'no-use-before-define' (remaining=41)
+2026-03-04T13:30:38.345Z eslint:rules Loading rule 'arrow-body-style' (remaining=40)
+2026-03-04T13:30:38.346Z eslint:rules Loading rule 'arrow-parens' (remaining=39)
+2026-03-04T13:30:38.346Z eslint:rules Loading rule 'arrow-spacing' (remaining=38)
+2026-03-04T13:30:38.347Z eslint:rules Loading rule 'constructor-super' (remaining=37)
+2026-03-04T13:30:38.348Z eslint:rules Loading rule 'generator-star-spacing' (remaining=36)
+2026-03-04T13:30:38.348Z eslint:rules Loading rule 'no-class-assign' (remaining=35)
+2026-03-04T13:30:38.349Z eslint:rules Loading rule 'no-confusing-arrow' (remaining=34)
+2026-03-04T13:30:38.350Z eslint:rules Loading rule 'no-const-assign' (remaining=33)
+2026-03-04T13:30:38.350Z eslint:rules Loading rule 'no-duplicate-imports' (remaining=32)
+2026-03-04T13:30:38.351Z eslint:rules Loading rule 'no-new-symbol' (remaining=31)
+2026-03-04T13:30:38.352Z eslint:rules Loading rule 'no-restricted-exports' (remaining=30)
+2026-03-04T13:30:38.352Z eslint:rules Loading rule 'no-this-before-super' (remaining=29)
+2026-03-04T13:30:38.353Z eslint:rules Loading rule 'no-useless-computed-key' (remaining=28)
+2026-03-04T13:30:38.354Z eslint:rules Loading rule 'no-useless-rename' (remaining=27)
+2026-03-04T13:30:38.354Z eslint:rules Loading rule 'no-var' (remaining=26)
+2026-03-04T13:30:38.355Z eslint:rules Loading rule 'object-shorthand' (remaining=25)
+2026-03-04T13:30:38.356Z eslint:rules Loading rule 'prefer-arrow-callback' (remaining=24)
+2026-03-04T13:30:38.356Z eslint:rules Loading rule 'prefer-const' (remaining=23)
+2026-03-04T13:30:38.357Z eslint:rules Loading rule 'prefer-numeric-literals' (remaining=22)
+2026-03-04T13:30:38.358Z eslint:rules Loading rule 'prefer-reflect' (remaining=21)
+2026-03-04T13:30:38.359Z eslint:rules Loading rule 'prefer-rest-params' (remaining=20)
+2026-03-04T13:30:38.359Z eslint:rules Loading rule 'prefer-spread' (remaining=19)
+2026-03-04T13:30:38.360Z eslint:rules Loading rule 'prefer-template' (remaining=18)
+2026-03-04T13:30:38.361Z eslint:rules Loading rule 'require-yield' (remaining=17)
+2026-03-04T13:30:38.361Z eslint:rules Loading rule 'rest-spread-spacing' (remaining=16)
+2026-03-04T13:30:38.363Z eslint:rules Loading rule 'sort-imports' (remaining=15)
+2026-03-04T13:30:38.363Z eslint:rules Loading rule 'symbol-description' (remaining=14)
+2026-03-04T13:30:38.364Z eslint:rules Loading rule 'template-curly-spacing' (remaining=13)
+2026-03-04T13:30:38.365Z eslint:rules Loading rule 'yield-star-spacing' (remaining=12)
+2026-03-04T13:30:38.366Z eslint:rules Loading rule 'strict' (remaining=11)
+2026-03-04T13:30:38.367Z eslint:rules Loading rule 'indent-legacy' (remaining=10)
+2026-03-04T13:30:38.558Z eslint:eslint-helpers File "C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts" read in 1 ms
+2026-03-04T13:30:38.558Z eslint:linter Linting code for C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts (pass 1)
+2026-03-04T13:30:38.558Z eslint:linter Verify
+2026-03-04T13:30:38.558Z eslint:linter With flat config: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:38.559Z eslint:languages:js Parsing: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:42.951Z eslint:languages:js Parsing successful: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:42.951Z eslint:languages:js Scope analysis: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:42.951Z eslint:languages:js Scope analysis successful: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:43.004Z eslint:linter An error occurred while traversing
+2026-03-04T13:30:43.004Z eslint:linter Filename: C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+2026-03-04T13:30:43.004Z eslint:linter Parser Options: {
+  ecmaFeatures: {
+    globalReturn: true,
+    generators: false,
+    objectLiteralDuplicateProperties: false,
+    jsx: true
+  },
+  requireConfigFile: false,
+  allowImportExportEverywhere: true,
+  babelOptions: {
+    presets: [ 'next/babel' ],
+    caller: { supportsTopLevelAwait: true }
+  },
+  project: './tsconfig.json'
+}
+2026-03-04T13:30:43.005Z eslint:linter Settings: {
+  'import/resolver': {
+    node: { extensions: [Array] },
+    'C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-import-resolver-node\\index.js': { extensions: [Array] },
+    'C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-import-resolver-typescript\\lib\\index.cjs': { alwaysTryTypes: true }
+  },
+  'import/extensions': [ '.js', '.mjs', '.jsx', '.ts', '.tsx', '.d.ts' ],
+  'import/core-modules': [],
+  'import/ignore': [ 'node_modules', '\\.(coffee|scss|css|less|hbs|svg|json)$' ],
+  react: { pragma: 'React', version: 'detect' },
+  propWrapperFunctions: [ 'forbidExtraProps', 'exact', 'Object.freeze' ],
+  'import/parsers': {
+    '@typescript-eslint/parser': [ '.ts', '.tsx', '.d.ts' ],
+    'C:\\Users\\DELL\\Desktop\\webapp-v2\\node_modules\\eslint-config-next\\node_modules\\@typescript-eslint\\parser\\dist\\index.js': [ '.ts', '.mts', '.cts', '.tsx', '.d.ts' ]
+  },
+  'import/external-module-folders': [ 'node_modules', 'node_modules/@types' ]
+}
+
+Oops! Something went wrong! :(
+
+ESLint: 9.39.3
+
+Error: Error while loading rule '@typescript-eslint/naming-convention': You have used a rule which requires parserServices to be generated. You must therefore provide a value for the "parserOptions.project" property for @typescript-eslint/parser.
+Note: detected a parser other than @typescript-eslint/parser. Make sure the parser is configured to forward "parserOptions.project" to @typescript-eslint/parser.
+Occurred while linting C:\Users\DELL\Desktop\webapp-v2\src\app\api\vip\dashboard\route.ts
+    at throwError (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\getParserServices.js:39:11)
+    at getParserServices (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\getParserServices.js:23:9)
+    at create (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\rules\naming-convention.js:60:62)
+    at Object.create (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\RuleCreator.js:38:20)
+    at createRuleListeners (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1019:15)
+    at C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1151:7
+    at Array.forEach (<anonymous>)
+    at runRules (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1085:31)
+    at #flatVerifyWithoutProcessors (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:2115:4)
+    at Linter._verifyWithFlatConfigArrayAndWithoutProcessors (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:2203:43)
+error Command failed with exit code 2.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.

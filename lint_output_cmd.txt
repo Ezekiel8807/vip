@@ -1,0 +1,18 @@
+
+Oops! Something went wrong! :(
+
+ESLint: 9.39.3
+
+Error: Error while loading rule '@typescript-eslint/naming-convention': You have used a rule which requires parserServices to be generated. You must therefore provide a value for the "parserOptions.project" property for @typescript-eslint/parser.
+Note: detected a parser other than @typescript-eslint/parser. Make sure the parser is configured to forward "parserOptions.project" to @typescript-eslint/parser.
+Occurred while linting C:\Users\DELL\Desktop\webapp-v2\api.d.ts
+    at throwError (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\getParserServices.js:39:11)
+    at getParserServices (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\getParserServices.js:23:9)
+    at create (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\eslint-plugin\dist\rules\naming-convention.js:60:62)
+    at Object.create (C:\Users\DELL\Desktop\webapp-v2\node_modules\@typescript-eslint\utils\dist\eslint-utils\RuleCreator.js:38:20)
+    at createRuleListeners (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1019:15)
+    at C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1151:7
+    at Array.forEach (<anonymous>)
+    at runRules (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:1085:31)
+    at #flatVerifyWithoutProcessors (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:2115:4)
+    at Linter._verifyWithFlatConfigArrayAndWithoutProcessors (C:\Users\DELL\Desktop\webapp-v2\node_modules\eslint\lib\linter\linter.js:2203:43)

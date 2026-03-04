@@ -1,0 +1,67 @@
+/* Button */
+.phone-input-button .selected-flag:hover,
+.phone-input-button .selected-flag:focus {
+  background-color: #f6f8fa;
+}
+
+.phone-input-button.flag-dropdown {
+  margin: 0.25rem 0 0.25rem 0.25rem;
+  border: 1px solid rgba(194, 196, 207, 0.2);
+  background-color: #f4f4f4;
+}
+
+.dark .phone-input-button.flag-dropdown {
+  background-color: #0a0a0a;
+}
+.dark .phone-input-button.flag-dropdown:hover,
+.dark .phone-input-button.flag-dropdown:active {
+  background-color: #0a0a0a;
+}
+.dark .phone-input-button .selected-flag:hover,
+.dark .phone-input-button .selected-flag:focus {
+  background-color: #0a0a0a;
+}
+
+/* .react-tel-input .flag-dropdown.open {
+  z-index: 0;
+} */
+
+.react-tel-input .flag-dropdown.open .selected-flag {
+  background-color: #f6f8fa;
+}
+
+.dark .react-tel-input .flag-dropdown.open .selected-flag {
+  background-color: #0a0a0a;
+}
+
+/* Dropdown */
+
+/* .phone-input-dropdown {
+  z-index: 2;
+} */
+
+.dark .phone-input-dropdown {
+  background-color: #0a0a0a;
+}
+
+/* Search */
+
+.phone-input-search.search input::placeholder {
+  font-size: 13px;
+}
+.dark .phone-input-search.search {
+  background-color: #0a0a0a;
+}
+.dark .phone-input-search.search input {
+  background-color: #2e2e2e;
+  border: 1px solid rgba(194, 196, 207, 0.2);
+}
+.dark .phone-input-dropdown > .country:hover {
+  background-color: #121212;
+}
+.dark .phone-input-dropdown > .country.highlight :hover {
+  background-color: #2e2e2e;
+}
+.dark .phone-input-dropdown > .country.highlight {
+  background-color: #2e2e2e;
+}

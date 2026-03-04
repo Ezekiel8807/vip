@@ -1,0 +1,2 @@
+export const FIAT_DECIMAL_PRECISION = 2;
+export const DEFAULT_COIN_DECIMAL_PRECISION = 6;
